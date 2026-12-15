@@ -3,6 +3,8 @@ from discord.ext import commands
 import os
 import asyncio
 import random
+TOKEN = os.gentenv("TOKEN")
+bot.run(TOKEN)
 
 # Token uthao environment variable se
 TOKEN = os.getenv('DISCORD_TOKEN')
