@@ -83,6 +83,6 @@ async def spam(ctx, amount=5):
     await ctx.send(f"✅ Sent {amount} spam messages.")
 
 try:
-    bot.run(TOKEN, bot=False)
+    bot.run(TOKEN)
 except Exception as e:
     print(f"Error: {e}")
