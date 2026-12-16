@@ -3,11 +3,9 @@ from discord.ext import commands
 import os
 import asyncio
 import random
-TOKEN = os.gentenv("TOKEN")
-bot.run(TOKEN)
 
-# Token uthao environment variable se
-TOKEN = os.getenv('DISCORD_TOKEN')
+# Token
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 if not TOKEN:
     print("Error: DISCORD_TOKEN missing!")
@@ -20,7 +18,11 @@ intents.messages = True
 intents.voice_states = True
 intents.guilds = True
 
-bot = commands.Bot(command_prefix='!', intents=intents)
+# Bot setup
+bot = commands.Bot(
+    command_prefix="!",
+    intents=intents
+)
 
 # Auto Reply Database (Tum yahan changes kar sakte ho)
 AUTO_REPLIES = {
